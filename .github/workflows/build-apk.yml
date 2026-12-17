@@ -24,7 +24,7 @@ jobs:
       - name: Extract project
         run: |
           mkdir source
-          unzip -q ErkinYol3D_GitHubga_yuklash.zip -d source
+          unzip -q ErkinYol3D* -d source
 
       - name: Build APK
         run: gradle -p source assembleDebug
